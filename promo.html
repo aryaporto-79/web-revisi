@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GadgetZone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Lightbox CSS (pakai CDN saja, jangan double) -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark main-color">
+        <div class="container-fluid">
+            <button 
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggler="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            >
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <a class="navbar-brand me-auto" href="#">GadgetZone</a>
+            <ul class="navbar-nav"> 
+                <li class="nav-item me-5">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link" href="Produk.html">Produk</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link active" href="#Promo">Promo</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link" href="Keranjang.html">
+                        <i class="bi bi-cart2">Keranjang</i></a>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    <!--Baner-->
+    <div class="container-fluid banner2 align-items-center d-flex justify-content-center">
+        <div class="container">
+            <h1 class="text-light text-center mb-3"> Semua Promo Untuk Anda</h1>
+            <div class="col-md-8 offset-md-2"></div>
+        </div>
+    </div>
+    <!--promo section-->
+    <div class="container-fluid py-5">
+        <div class="container">
+    <!--kategori promo-->
+    <div class="row justify-content-center mb-4">
+        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div class="btn btn-outline-warning w-100 fs-5 filter-btn active" data-target="semuaPromo">
+                Semua Promo
+            </div>
+        </div>
+        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div class="btn btn-outline-warning w-100 fs-5 filter-btn" data-target="promoDiskon">
+                 Promo Diskon
+            </div>
+        </div>
+        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+            <div class="btn btn-outline-warning w-100 fs-5 filter-btn" data-target="promoBonus">
+                Promo Bonus
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <!-- isi semua promo -->
+ <div id="semuaPromo" class="promo-section">
+  <div class="row justify-content-center">
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="Lenovo.webp" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="Lenovo.webp" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">laptop lenovo</h5>
+          <p class="card-text">Diskon 10% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ACER.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ACER.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop acer</h5>
+          <p class="card-text">Diskon 10% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ROG1.jpg" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ROG1.jpg" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Rog</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ACER2.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ACER2.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop acer</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ROG1.jpg" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ROG1.jpg" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Rog</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="HP3.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="HP3.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Hp</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="MSI.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="MSI.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Msi</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="Lenovo2.jfif" data-lightbox="promo" data-title="Nasi Ayam Goreng">
+          <img src="Lenovo2.jfif" class="card-img-top" alt="Nasi Ayam Goreng" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Lenovo</h5>
+          <p class="card-text">Diskon 20% untuk semua produk</p>
+        </div>
+      </div>
+    </div>
+  </div>
+ </div>
+
+ <div id="promoDiskon" class="promo-section" style="display: none;">
+  <div class="row justify-content-center">
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="HP3.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="HP3.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Hp</h5>
+          <p class="card-text">Diskon 20% untuk.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="MSI.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="MSI.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Msi</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="Lenovo2.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="Lenovo2.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Lenovo</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="Lenovo.webp" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="Lenovo.webp" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Lenovo</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+ </div>
+
+ <div id="promoBonus" class="promo-section" style="display: none;">
+  <div class="row justify-content-center">
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ASUS1.png" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ASUS1.png" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Asus</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ACER2.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ACER2.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Acer</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ACER.jfif" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ACER.jfif" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Acer</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+      <div class="card">
+        <a href="ROG1.jpg" data-lightbox="promo" data-title="Chocolate Mouse">
+          <img src="ROG1.jpg" class="card-img-top" alt="" />
+        </a>
+        <div class="card-body">
+          <h5 class="card-title">Laptop Rog</h5>
+          <p class="card-text">Diskon 20%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+ </div>
+
+ <footer class="bg-dark bg-footer text-light py-4">
+      <div class="container">
+        <div class="row text-center text-md-start">
+          <div class="col-md-4 mb-3 mb-md-0">
+            <h5 class="fw-bold">Kafe Saya</h5>
+            <p class="text-light small">
+              Toko Laptop, barng pasti original,
+                     menjual bekas dan baru dengan harga termurah.
+            </p>
+          </div>
+
+          <div class="col-md-4 mb-3 mb-md-0">
+            <h6 class="fw-bold mb-3">Navigasi</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="index.html" class="text-light text-decoration-none">Home</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">Produk</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">Promo</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="text-light mb-1"><i class="text-light bi bi-geo-alt-fill me-2"></i>Jl. Sudirman No. 90, Malang</li>
+                    <li class="text-light mb-1"><i class="text-light bi bi-telephone-fill me-2"></i>+62 123 3456 6789</li>
+                    <li class="text-light"><i class="text-light bi bi-envelope-fill me-2"></i>GadgetZone@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3" />
+        <p class="text-center text-light small mb-0">
+          &copy; 2025 GadgetZone. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+<script src="bootstrap-5.0.0-dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const filterBtns = document.querySelectorAll(".filter-btn");
+const sections = ["semuaPromo", "promoDiskon", "promoBonus"];
+
+filterBtns.forEach(function(btn) {
+    btn.addEventListener("click", function() {
+        var target = btn.getAttribute("data-target");
+
+        filterBtns.forEach(function(b) {
+            b.classList.remove("active");
+        });
+        btn.classList.add("active");
+
+        sections.forEach(function(id) {
+            var el = document.getElementById(id);
+            if (id === target) {
+                el.style.display = "block";
+
+                el.classList.remove("promo-section");
+                void el.offsetWidth;
+                el.classList.add("promo-section");
+            } else {
+                el.style.display = "none";
+            }
+        });
+    });
+});
+
+</script>
+
+</body>
+</html>

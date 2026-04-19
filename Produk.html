@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GadgetZone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Lightbox CSS (pakai CDN saja, jangan double) -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm py-3">
+    <div class="container">
+        <a class="navbar-brand text-light fw-bold" href="#">GadgetZone</a>
+
+            <ul class="navbar-nav">
+                <li class="nav-item me-5">
+                    <a class="nav-link text-light"  href="index.html">Home</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link text-light" href="#Produk">Produk</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link active text-light" href="promo.html">Promo</a>
+                </li>
+                <li class="nav-item me-5">
+                    <a class="nav-link text-light" href="Keranjang.html">
+                        <i class="bi bi-cart2">Keranjang</i></a>
+                </li>
+            </ul>
+        </div>
+        </div>
+</nav>
+
+<section id="home" class="container-fluid banner2 d-flex align-items-center">
+    <div class="container text-center text-light">
+        <h2 class="display-5">Welcome in GadgetZone</h2>
+        <h3 class="fs-4 text-warning">What do you want to Buy?</h3>
+    </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="container-fluid py-5">
+    <div class="container">
+        <div class="row">
+
+            <!-- KATEGORI -->
+            <div class="col-md-4 col-lg-3 mb-4">
+                <h4>Kategori</h4>
+                <ul class="list-group">
+                    <li class="list-group-item active">Semua</li>
+                    <li class="list-group-item">Laptop gaming</li>
+                    <li class="list-group-item">Laptop Harian</li>
+                    <li class="list-group-item">Laptop Kerja</li>
+                </ul>
+            </div>
+
+            <!-- PRODUK LIST -->
+            <div class="col-md-8 col-lg-9">
+                <div class="row g-4">
+
+                    <!-- CARD TEMPLATE -->
+                    
+                    <!-- Laptop Kerja1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="ACER.jfif" data-lightbox="produk" data-title="Ribeye">
+                                <img src="ACER.jfif" class="card-img-top" alt="Ribeye">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">laptop kerja Acer</h5>
+                                <p class="card-text">Ringan & praktis untuk harian<br>Rp 6.000.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Kerja2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="ASUS1.png" data-lightbox="produk" data-title="Beef Wellington">
+                                <img src="ASUS1.png" class="card-img-top" alt="Beef Wellington">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">laptop kerja Asus</h5>
+                                <p class="card-text"> kerja makin lancar<br>Rp 7.500.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Kerja3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="Lenovo.webp" data-lightbox="produk" data-title="Ramen">
+                                <img src="Lenovo.webp" class="card-img-top" alt="Ramen">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">laptop kerja Lenovo</h5>
+                                <p class="card-text">Tangguh nyaman di gunakan<br>Rp 5.000.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Gaming1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="ROG1.jpg" data-lightbox="produk" data-title="Chicken Katsu">
+                                <img src="ROG1.jpg" class="card-img-top" alt="Chicken Katsu">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop gaming Rog</h5>
+                                <p class="card-text">Performa gahar untuk gaming maksimal<br>Rp 15.000.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Gaming2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="MSI.jfif" data-lightbox="produk" data-title="Chicken Steak">
+                                <img src="MSI.jfif" class="card-img-top" alt="Chicken Steak">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop gamig Msi</h5>
+                                <p class="card-text">Kencang & responsif untuk semua game<br>Rp 13.500.000</p>
+                               <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail2.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Gaming3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="ROG2.jfif" data-lightbox="produk" data-title="Udon">
+                                <img src="ROG2.jfif" class="card-img-top" alt="Udon">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop gaming Rog</h5>
+                                <p class="card-text">Visual tajam, pengalaman makin nyata<br>Rp 16.000.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Harian1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="ACER2.jfif" data-lightbox="produk" data-title="Rice Bowl">
+                                <img src="ACER2.jfif" class="card-img-top" alt="Rice Bowl">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop harian Asus</h5>
+                                <p class="card-text">Model slim mudah di bawa ke mana-mana dan Anti Air<br>Rp 5.000.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Harian2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="HP3.jfif" data-lightbox="produk" data-title="Sushi">
+                                <img src="HP3.jfif" class="card-img-top" alt="Sushi">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop harian Hp</h5>
+                                <p class="card-text">Nyaman dipakai, kerja jadi lebih mudah<br>Rp 5 500.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Laptop Harian3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="Lenovo2.jfif" data-lightbox="produk" data-title="Meatball">
+                                <img src="Lenovo2.jfif" class="card-img-top" alt="Meatball">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop harian Lenovo</h5>
+                                <p class="card-text">Tangguh & hemat untuk kebutuhan harian<br>RRp 4.800.000</p>
+                                <div class="dropdown">
+                  <button class="btn btn-outline-warning dropdown-toggle w-100" data-bs-toggle="dropdown">
+                    Pilih Aksi
+                  </button>
+                  <ul class="dropdown-menu w-100">
+                    <li><a class="dropdown-item" href="#">Tambah ke Keranjang</a></li>
+                    <li><a class="dropdown-item" href="detail1.html">Detail Produk</a></li>
+                  </ul>
+                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Pagination -->
+<nav aria-label="Page navigation">
+  <ul class="pagination justify-content-center">
+    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+    <li class="page-item"><a class="page-link" href="#">2</a></li>
+    <li class="page-item"><a class="page-link" href="#">Next</a></li>
+  </ul>
+</nav>
+
+<!-- footer & suscribe buka-->
+<div class="warna container-fluid py-5 footer" style="background-color: #c2cad3;">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                 <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class=" text-light py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">GadgetZone</h5>
+                <p class="text-kafe">Toko Laptop, barng pasti original,
+                     menjual bekas dan baru dengan harga termurah.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="home" class="text-nav-bawah">Home</a></li>
+                    <li><a href="produk" class="text-nav-bawah">produk</a></li>
+                    <li><a href="promo" class="text-nav-bawah">Promo</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="text-light mb-1"><i class="text-light bi bi-geo-alt-fill me-2"></i>Jl. Sudirman No. 90, Malang</li>
+                    <li class="text-light mb-1"><i class="text-light bi bi-telephone-fill me-2"></i>+62 123 3456 6789</li>
+                    <li class="text-light"><i class="text-light bi bi-envelope-fill me-2"></i>GadgetZone@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-light small mb-0">
+            &copy; 2025 GadgetZone. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<!-- footer & suscribe tutup -->
+<!-- Lightbox JS -->
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
